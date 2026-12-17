@@ -1,0 +1,7 @@
+.venv/
+.run-tmp/
+.skilltree/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
