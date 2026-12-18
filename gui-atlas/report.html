@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GUI 版式图鉴 · 双端实测</title>
+<style>
+:root{color-scheme:light;--paper:#f6f6f3;--ink:#1c2221;--sub:#586460;--line:#d2d6cf;--accent:#026653;--spot:#e6fa79;--mono:Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 "Segoe UI","Microsoft YaHei UI",sans-serif}
+a{color:inherit;text-underline-offset:4px}
+button,select,input,textarea{font:inherit;color:inherit}
+button,select{border:1px solid var(--line);background:white;border-radius:6px;padding:6px 12px;cursor:pointer;white-space:nowrap}
+button:hover,select:hover{border-color:var(--accent);color:var(--accent)}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid #db7818;outline-offset:3px}
+.wrapper{width:min(94%,1880px);margin:auto}
+header{background:#152d2a;color:#fff;border-top:4px solid var(--spot)}
+.mast,.bar,.row,.legend,.identity,.group,footer,.viewerbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.mast{padding:30px 0 26px;justify-content:space-between}
+.kicker{font:700 12px var(--mono);letter-spacing:.13em;color:var(--spot)}
+h1{font-size:clamp(28px,3.4vw,48px);letter-spacing:-.04em;margin:5px 0 0;line-height:1.25}
+.meta{color:#ccd9d5;margin:10px 0 0}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}
+nav a{text-decoration:none;border-bottom:1px solid #82a09b}
+nav a:hover{color:var(--spot)}
+.controls{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:3}
+.bar{padding:14px 0;font-size:14px;gap:10px}
+.group{gap:0;flex-wrap:nowrap}
+.group button{border-radius:0;margin-right:-1px}
+.group button:first-child{border-radius:6px 0 0 6px}
+.group button:last-child{border-radius:0 6px 6px 0}
+button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+#export{background:var(--accent);color:white;border-color:var(--accent)}
+.count{margin-left:auto;font:14px var(--mono);color:var(--sub)}
+.info{color:var(--sub);font-size:14px;margin:20px 0 0}
+article{padding:28px 0 36px;border-bottom:1px solid #b8bfbb;break-inside:avoid;scroll-margin-top:130px}
+.row,footer,.viewerbar{justify-content:space-between}
+h2{font-size:24px;margin:0;letter-spacing:-.02em}
+.num{font:600 17px var(--mono);color:var(--accent);border-right:2px solid var(--line);padding-right:14px}
+.en{font-family:var(--mono);font-size:14px;color:var(--sub)}
+.tag{font-size:13px;background:#d9ece2;color:#18503d;padding:2px 9px;border-radius:4px}
+.tag.fix{background:#ffe8c4;color:#86460a}
+.marked{background:#fff2cc!important;color:#543408!important;border-color:#b98a17!important}
+.pick{display:flex;align-items:center;gap:6px;font-size:14px}
+.pick input{accent-color:var(--accent);height:16px;width:16px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:12px}
+figure{margin:0;min-width:0}
+figcaption{color:var(--sub);font-weight:500;font-size:13px;margin-bottom:6px;display:flex;justify-content:space-between;align-items:center}
+.shot{width:100%;display:block;cursor:zoom-in;border-radius:3px;overflow:hidden;padding:0;background:#e9ebe6;box-shadow:0 2px 5px #2739270a}
+.shot:hover{box-shadow:0 0 0 2px var(--accent)}
+img{display:block;width:100%;height:auto}
+.reading{color:#3a4441;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:16px}
+.reading p{margin:0;text-wrap:balance}
+.colors{margin-top:10px;font-size:13px;color:var(--sub)}
+summary{cursor:pointer;display:list-item}
+.sample{display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:center;padding:12px 0}
+.map{display:grid;grid-template-columns:repeat(5,1fr);aspect-ratio:1;border:1px solid var(--line)}
+.swatch{display:inline-block;width:16px;height:16px;border:1px solid #0002;border-radius:2px;vertical-align:middle;margin-right:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px 15px;font:13px var(--mono)}
+.colors p{margin:6px 0 0}
+@media print{.colors{display:none}}
+.reading b{display:inline-block;margin-right:10px;color:var(--accent)}
+footer{gap:12px;color:var(--sub);margin-top:15px;font-size:13px}
+textarea{width:100%;background:#fff;border:1px solid var(--line);border-radius:5px;padding:12px;min-height:72px;resize:vertical;margin-top:12px}
+[hidden]{display:none!important}
+.bottom{margin:32px auto 60px;color:var(--sub)}
+dialog{border:none;padding:0;background:#121b19;color:white;width:100vw;height:100dvh;max-height:100dvh;max-width:100vw;margin:0}
+dialog[open]{display:flex;flex-direction:column}
+dialog button{color:white;background:#293d39;border-color:#50645e}
+dialog button:hover{color:var(--spot);border-color:var(--spot)}
+.viewerbar{padding:10px 2vw;border-bottom:1px solid #51605d}
+.viewerbar strong{font-size:18px}
+#stage{margin:auto;width:100%;overflow:auto;min-height:0;padding:12px 2vw;display:flex;gap:14px;align-items:safe center;justify-content:safe center;flex:1}
+#stage figure{flex:1;min-width:0}
+#stage figcaption{color:#d2dcd5}
+#stage img{width:100%;max-height:calc(100dvh - 132px);object-fit:contain;cursor:zoom-in}
+#stage.raw figure{min-width:max-content;flex:0 0 auto}
+#stage.raw img{width:auto;max-height:none;cursor:zoom-out}
+@media(max-width:1000px){.controls{position:static}.bar{gap:8px}.count{margin-left:0}.pair,.reading{grid-template-columns:1fr}.pair{gap:15px}article{padding:20px 0}.info{font-size:13px}#stage{flex-direction:column}#stage figure{width:100%;flex:auto}#stage img{max-height:none}#stage.raw figure{width:auto}}
+@media print{@page{size:A3 landscape;margin:12mm}.controls,.pick,.info,footer,.bottom,header,textarea,dialog{display:none!important}.wrapper{width:100%}.pair,.reading{grid-template-columns:1fr 1fr!important}article{break-after:page;border:0;padding:12mm 0}article:last-child{break-after:auto}.reading{font-size:17px}body{background:white}*{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header><div class="wrapper mast">
+<div><div class="kicker">GUI ATLAS &nbsp; / &nbsp; 01</div><h1>GUI 版式图鉴</h1><p class="meta" id="meta">Cathode Hub × SLbench</p></div>
+<nav><a href="review.pdf">逐套 PDF</a><a href="overview.png">总览长图</a><a href="samples.zip">样例源码</a><a href="../skills/gui-design/SKILL.md">设计总则</a><a href="briefs/web.md">网页题</a><a href="briefs/desktop.md">桌面题</a><a href="RESEARCH.md">风格来源</a><a href="README.md">实验说明</a></nav>
+</div></header>
+<div class="controls"><div class="wrapper bar">
+<div class="group" id="size"><button data-size="" aria-pressed="true">1440 × 900</button><button data-size="-small" aria-pressed="false">1040 × 720</button></div>
+<select aria-label="筛选" id="filter"><option value="all">全部风格</option><option value="direct">首轮通过</option><option value="tuned">调色后通过</option><option value="fix">建议复查</option><option value="marked">我标记的</option></select>
+<select id="jump" aria-label="跳到风格"></select>
+<button id="blind" aria-pressed="false">盲看</button>
+<button id="compare" disabled>对比 0 / 2</button>
+<span class="count" id="count" role="status"></span>
+<button id="export">导出意见</button>
+</div></div>
+<main class="wrapper">
+<p class="info" id="guide">点图放大，方向键切换风格和平台，空格查看原尺寸。勾选两套可同端对比。标记与批注仅保存在本机，建议导出留存。</p>
+<div id="list"></div><p class="bottom" id="bottom">每套来自一个独立会话。图中为本地模拟数据，拍摄时刻与数值可能不同。评语只针对本轮样本。</p>
+</main>
+<dialog id="viewer" aria-label="截图查看器"><div class="viewerbar"><strong id="caption"></strong><div class="row">
+<button id="prev">← 上一套</button><button id="next">下一套 →</button><button id="platform">切换平台</button><button id="resize">切换尺寸</button><button id="zoom">原尺寸</button><button id="close">关闭 Esc</button>
+</div></div><div id="stage"></div></dialog>
+<script src="data.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const all=window.atlas, labels={web:'网页 · Cathode Hub',desktop:'桌面 · SLbench'};
+const storeKey='gui-atlas-feedback-v1';
+let state={},small='',blind=false,chosen=[],visible=[],current=null,side='web',pair=false;
+try{state=JSON.parse(localStorage.getItem(storeKey)||'{}')}catch{}
+function save(){
+  try{localStorage.setItem(storeKey,JSON.stringify(state))}
+  catch{$('guide').textContent='浏览器不允许本地保存。请在关闭页面前导出意见。'}
+}
+function title(c){return blind?'样本 '+c.no:c.no+' · '+c.title}
+const originals=new Set();
+function imageKey(c,k){return (c.tuned&&k==='web'&&!originals.has(c.slug)?'tuned-':'')+k+small}
+function source(c,k){return 'results/'+c.slug+'/'+imageKey(c,k)+'.png'}
+function allowed(c){
+  const f=$('filter').value;
+  if(f==='direct'||f==='tuned')return c.verdict==='pass'&&c.tuned===(f==='tuned');
+  return f==='all'||(f==='marked'?state[c.slug]?.marked:c.verdict===f);
+}
+function tally(){
+  $('count').textContent=visible.length+' / '+all.length+' 套 · 标记 '+all.filter(c=>state[c.slug]?.marked).length;
+  $('compare').disabled=chosen.length!==2;
+  $('compare').textContent='对比 '+chosen.length+' / 2';
+}
+function refresh(){
+  visible=all.filter(allowed);
+  $('list').replaceChildren();$('jump').replaceChildren(new Option('跳到风格',''));
+  $('blind').setAttribute('aria-pressed',blind);
+  for(const b of $('size').children)b.setAttribute('aria-pressed',b.dataset.size===small);
+  for(const c of visible){
+    $('jump').add(new Option(title(c),c.slug));
+    const article=document.createElement('article');article.id=c.slug;
+    const feedback=state[c.slug]||={};
+    article.innerHTML=`<div class="row"><div class="identity">
+      <span class="num">${c.no}</span><h2>${blind?'样本 '+c.no:c.title}</h2>
+      ${blind?'':'<span class="en">'+c.en+'</span><span class="tag '+c.verdict+'">'+(c.verdict==='pass'?(c.tuned?'调色后通过':'首轮通过'):'建议复查')+'</span>'}
+      </div><div class="pick"><label class="pick"><input type="checkbox">对比</label><button class="mark">标记改进</button><button class="write">批注</button></div></div>
+      <div class="pair"></div>
+      ${blind?'':'<div class="reading"><p><b>网页</b>'+c.web+'</p><p><b>桌面</b>'+c.desktop+'</p></div><footer><span>'+c.note+'</span><div class="row"><a href="../skills/style-'+c.slug+'/SKILL.md">风格技能</a><a href="results/'+c.slug+'/audit.json">实验记录</a></div></footer>'}
+      <textarea placeholder="记录希望修改的位置、原因和期望效果…" aria-label="样本 ${c.no} 批注" hidden></textarea>`;
+    const a=s=>article.querySelector(s);
+    if(c.tuned&&!blind){
+      const swap=document.createElement('button');
+      swap.className='swap';
+      swap.textContent=originals.has(c.slug)?'看调色版':'看原始版';
+      swap.onclick=()=>{
+        if(originals.has(c.slug))originals.delete(c.slug);else originals.add(c.slug);
+        refresh();
+        $(c.slug).querySelector('.swap').focus({preventScroll:true})
+      };
+      a('div.pick').prepend(swap);
+      const link=document.createElement('a');
+      link.textContent='色值与复测';link.href='results/'+c.slug+'/adjustment.json';
+      a('footer .row').prepend(link);
+    }
+    const check=a('input'),mark=a('.mark'),area=a('textarea');
+    check.checked=chosen.includes(c);
+    check.onchange=()=>{
+      if(check.checked){if(chosen.length===2){const removed=chosen.shift();const el=$(removed.slug)?.querySelector('input');if(el)el.checked=false}chosen.push(c)}
+      else chosen=chosen.filter(x=>x!==c);
+      tally();
+    };
+    const showMark=()=>{mark.classList.toggle('marked',!!feedback.marked);mark.textContent=feedback.marked?'已标记 ✓':'标记改进';mark.setAttribute('aria-pressed',!!feedback.marked)};
+    showMark();
+    mark.onclick=()=>{feedback.marked=!feedback.marked;showMark();save();tally();if(!allowed(c))refresh()};
+    area.value=feedback.note||'';area.hidden=!area.value;
+    area.oninput=()=>{feedback.note=area.value;save()};
+    a('.write').onclick=()=>{area.hidden=!area.hidden;if(!area.hidden)area.focus()};
+    for(const k of Object.keys(labels)){
+      const f=document.createElement('figure');
+      f.innerHTML=`<figcaption>${labels[k]}<span>${small?'1040 × 720':'1440 × 900'}</span></figcaption><button class="shot"><img loading="lazy" src="${source(c,k)}" width="${small?1040:1440}" height="${small?720:900}" alt="${title(c)+' '+labels[k]}"></button>`;
+      f.querySelector('button').onclick=()=>openViewer(c,k,false);
+      if(!blind){
+        const info=c.palette[imageKey(c,k)],d=document.createElement('details');
+        if(c.tuned&&k==='web')f.querySelector('figcaption').firstChild.appendData(originals.has(c.slug)?' · 会话原图':' · 复测版');
+        d.className='colors';
+        d.innerHTML='<summary>查看取色与空间分布</summary><div class="sample"><div class="map">'+
+          info.rows.flat().map(v=>'<span style="background:'+v+'" title="'+v+'"></span>').join('')+
+          '</div><div><div class="chips">'+Object.entries(info.approx_area).map(([v,n])=>'<span><i class="swatch" style="background:'+v+'"></i>'+v+' · '+(n*100).toFixed(1)+'%</span>').join('')+
+          '</div><p>左为模糊后的 5 × 5 分区，右为原图相近色的估算面积。'+(info.accent_candidate?'强调色候选 <i class="swatch" style="background:'+info.accent_candidate+'"></i>'+info.accent_candidate:'')+'</p></div></div>';
+        f.append(d);
+      }
+      a('.pair').append(f);
+    }
+    $('list').append(article);
+  }
+  if(!visible.length)$('list').textContent='当前筛选下没有样本。';
+  tally();
+}
+function paint(){
+  const rows=pair?chosen:[current];
+  $('caption').textContent=(pair?'并排对比':title(current))+'  /  '+labels[side]+(small?' · 1040 × 720':' · 1440 × 900');
+  $('stage').replaceChildren();
+  for(const c of rows){
+    const f=document.createElement('figure');
+    f.innerHTML=`<figcaption>${title(c)}<a href="${source(c,side)}" target="_blank" rel="noopener">打开原图 ↗</a></figcaption><img alt="${title(c)}" src="${source(c,side)}">`;
+    f.querySelector('img').onclick=zoom;$('stage').append(f)
+  }
+  $('stage').scrollTo(0,0);
+  $('prev').hidden=$('next').hidden=pair;
+  $('platform').textContent=side==='web'?'看桌面 ↓':'看网页 ↑';
+  $('resize').textContent=small?'看大窗口':'看小窗口';
+}
+function openViewer(c,k,compare){
+  current=c;side=k;pair=compare;
+  $('stage').classList.remove('raw');$('zoom').textContent='原尺寸';paint();$('viewer').showModal();
+}
+function step(delta){if(!pair){current=visible[(visible.indexOf(current)+delta+visible.length)%visible.length];paint()}}
+function zoom(){$('zoom').textContent=$('stage').classList.toggle('raw')?'适应窗口':'原尺寸'}
+$('zoom').onclick=zoom;
+$('close').onclick=()=>$('viewer').close();
+$('viewer').onclose=()=>{if(!pair)$(current.slug)?.scrollIntoView({block:'nearest'})};
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+$('platform').onclick=()=>{side=side==='web'?'desktop':'web';paint()};
+$('resize').onclick=()=>{small=small?'':'-small';refresh();paint()};
+$('viewer').onkeydown=e=>{
+  if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown',' '].includes(e.key))e.preventDefault();
+  if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1);
+  if(e.key==='ArrowUp'||e.key==='ArrowDown'){side=e.key==='ArrowUp'?'web':'desktop';paint()}
+  if(e.key===' ')zoom()
+};
+$('compare').onclick=()=>openViewer(chosen[0],'web',true);
+$('filter').onchange=()=>{chosen=[];refresh()};
+$('jump').onchange=()=>{if($('jump').value)$($('jump').value).scrollIntoView();$('jump').selectedIndex=0};
+$('blind').onclick=()=>{blind=!blind;originals.clear();refresh()};
+for(const b of $('size').children)b.onclick=()=>{small=b.dataset.size;refresh()};
+$('export').onclick=()=>{
+  const rows=all.filter(c=>state[c.slug]?.marked||state[c.slug]?.note).map(c=>({编号:c.no,风格:c.title,技能:'style-'+c.slug,待改:!!state[c.slug].marked,意见:state[c.slug].note||''}));
+  const url=URL.createObjectURL(new Blob([JSON.stringify(rows,null,2)],{type:'application/json;charset=utf-8'}));
+  const a=document.createElement('a');a.href=url;a.download='GUI-评审意见.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),3000);
+};
+$('meta').textContent='Cathode Hub × SLbench　/　'+all.length+' 套风格　/　'+(all.length*4)+' 张主图 · '+(all.filter(c=>c.tuned).length*2)+' 张调色前原图';
+if(!all.some(c=>c.verdict==='fix'))$('filter').querySelector('[value=fix]').remove();
+refresh();
+</script>
+</body></html>
