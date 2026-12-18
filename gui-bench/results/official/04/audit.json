@@ -1,0 +1,74 @@
+{
+  "case": "04",
+  "skills": {},
+  "inputs": {
+    "brief.txt": "026cc3d6b0fdf8556b1adc00924a8c3863fce0a1189248df3cfb1a7d303b0c4c",
+    "capture.py": "e608d75e93a319185876b4c270fda260e523dec76f116b2bfe8573d0aa5c6260",
+    "fixture.py": "cfe51b07096592c355e7cf1d292a0304b4f94e47562a8ad4096c847527a68df9"
+  },
+  "cli": "0.178.0",
+  "official": {
+    "name": "visualize",
+    "version": "1.1.0",
+    "sha256": "e6ea7c8a65bdc0c556cacad204b43225983f7784340475465aae27a0145c240e"
+  },
+  "exit": 0,
+  "seconds": 331.86,
+  "main": "502c699ce4d18f57bc5758d3730ecd80afdfb00768b1e0cbed7905c8feb6aab5",
+  "parent": "01a2831b-12db-7823-85ac-cee6fa9d4046",
+  "child": "01a2831b-351f-70f1-ba82-d39d7b46b622",
+  "trace": {
+    "images_seen": 13,
+    "listed": [
+      "visualize"
+    ],
+    "body_seen": [
+      "visualize"
+    ],
+    "turns": 1,
+    "fork_turns": "none",
+    "model": "gpt-6.3-astra",
+    "effort": "high",
+    "first_tool_read": true,
+    "skill_lines": 324,
+    "lines_differing": 7,
+    "extra_reference_calls": [
+      "mockups.md"
+    ]
+  },
+  "qt": "6.12.0",
+  "pyqt": "6.12.1",
+  "screen": {
+    "name": "Desktop",
+    "x": 0,
+    "y": 0,
+    "width": 1920,
+    "height": 1080,
+    "logicalDpi": 96,
+    "devicePixelRatio": 1.0
+  },
+  "images": {
+    "main": {
+      "sha256": "395c107b9340153e55935496d99a74504de1383f03090d629a4bb7770ccb0364",
+      "size": [
+        1180,
+        760
+      ]
+    },
+    "calendar": {
+      "sha256": "1a3b09d3934f900d34bffe333bd93fec90f2d19780a484c31476e5b58784f47b",
+      "size": [
+        1180,
+        760
+      ]
+    },
+    "narrow": {
+      "sha256": "9f55476697e6dadf7cee97995c9762839232f8782ba1b3802bf278c7432188ca",
+      "size": [
+        960,
+        660
+      ]
+    }
+  },
+  "date": "2026-12-17"
+}

@@ -1,0 +1,105 @@
+{
+  "colors": {
+    "#bf392b": "#ab2d21"
+  },
+  "before": {
+    "1040": {
+      "count": 96,
+      "low": [
+        {
+          "text": "告警",
+          "fg": "#bf392b",
+          "bg": "#ffd8cc",
+          "ratio": 4.158,
+          "min": 4.5,
+          "size": 12,
+          "rect": [
+            198,
+            606,
+            24,
+            14
+          ],
+          "fail": true
+        }
+      ],
+      "min": 4.158
+    },
+    "1440": {
+      "count": 96,
+      "low": [
+        {
+          "text": "告警",
+          "fg": "#bf392b",
+          "bg": "#ffd8cc",
+          "ratio": 4.158,
+          "min": 4.5,
+          "size": 12,
+          "rect": [
+            278,
+            738,
+            24,
+            14
+          ],
+          "fail": true
+        }
+      ],
+      "min": 4.158
+    },
+    "errors": []
+  },
+  "after": {
+    "1040": {
+      "count": 96,
+      "low": [],
+      "min": 4.791
+    },
+    "1440": {
+      "count": 96,
+      "low": [],
+      "min": 4.791
+    },
+    "errors": []
+  },
+  "checks": [
+    "six devices",
+    "confirm target",
+    "cancel",
+    "confirm target",
+    "stopped",
+    "confirm target",
+    "restarted",
+    "reconnected",
+    "range, series, filters clicked"
+  ],
+  "screenshots": {
+    "id": "6a01e79d-f433-44fa-bef3-c8ac84dd79ec",
+    "errors": [],
+    "web": {
+      "size": [
+        1440,
+        900
+      ],
+      "scroll": [
+        1440,
+        900
+      ],
+      "text": 603,
+      "check_text": [],
+      "sha256": "98929ad379ca4b6077482785501393d2cc53df4cfdb1b41488a60fc7697df3d2"
+    },
+    "web-small": {
+      "size": [
+        1040,
+        720
+      ],
+      "scroll": [
+        1040,
+        720
+      ],
+      "text": 603,
+      "check_text": [],
+      "sha256": "dd391e864a21835fb75b39df4aa32933dc07848f18e810af4e212a807d98bedd"
+    }
+  },
+  "index_css_sha256": "6b8d1a179bf78a99dcd5e7ffd912aa9ccb289d03a22b14b48566619ac830ee73"
+}

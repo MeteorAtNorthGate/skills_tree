@@ -1,0 +1,129 @@
+{
+  "colors": {
+    "#ee3824": "#d42e1b"
+  },
+  "before": {
+    "1040": {
+      "count": 102,
+      "low": [
+        {
+          "text": "01",
+          "fg": "#ee3824",
+          "bg": "#fdfdfb",
+          "ratio": 3.945,
+          "min": 4.5,
+          "size": 14,
+          "fail": true
+        },
+        {
+          "text": "02",
+          "fg": "#ee3824",
+          "bg": "#fdfdfb",
+          "ratio": 3.945,
+          "min": 4.5,
+          "size": 14,
+          "fail": true
+        },
+        {
+          "text": "03",
+          "fg": "#ee3824",
+          "bg": "#fdfdfb",
+          "ratio": 3.945,
+          "min": 4.5,
+          "size": 14,
+          "fail": true
+        }
+      ],
+      "min": 3.945
+    },
+    "1440": {
+      "count": 102,
+      "low": [
+        {
+          "text": "01",
+          "fg": "#ee3824",
+          "bg": "#fdfdfb",
+          "ratio": 3.945,
+          "min": 4.5,
+          "size": 16.416,
+          "fail": true
+        },
+        {
+          "text": "02",
+          "fg": "#ee3824",
+          "bg": "#fdfdfb",
+          "ratio": 3.945,
+          "min": 4.5,
+          "size": 16.416,
+          "fail": true
+        },
+        {
+          "text": "03",
+          "fg": "#ee3824",
+          "bg": "#fdfdfb",
+          "ratio": 3.945,
+          "min": 4.5,
+          "size": 16.416,
+          "fail": true
+        }
+      ],
+      "min": 3.945
+    },
+    "errors": []
+  },
+  "after": {
+    "1040": {
+      "count": 102,
+      "low": [],
+      "min": 4.902
+    },
+    "1440": {
+      "count": 102,
+      "low": [],
+      "min": 4.902
+    },
+    "errors": []
+  },
+  "checks": [
+    "six devices",
+    "confirm target",
+    "cancel",
+    "confirm target",
+    "stopped",
+    "confirm target",
+    "restarted",
+    "reconnected",
+    "range, series, filters clicked"
+  ],
+  "screenshots": {
+    "id": "ef566494-ce8a-45ee-82fc-5abe1fcaa3d1",
+    "errors": [],
+    "web": {
+      "size": [
+        1440,
+        900
+      ],
+      "scroll": [
+        1440,
+        900
+      ],
+      "text": 696,
+      "check_text": [],
+      "sha256": "08a1c5bc408f026f0422e3e7b2b73b20b6cd2478f738e1042e94a7cc13a86c8f"
+    },
+    "web-small": {
+      "size": [
+        1040,
+        720
+      ],
+      "scroll": [
+        1040,
+        720
+      ],
+      "text": 696,
+      "check_text": [],
+      "sha256": "63b45230a5117028208f4d32d4f90aa4d41d37a6e314bea810e58bb8d5e3cc01"
+    }
+  },
+  "index_css_sha256": "89a551a8ae0d472c95c2f175c9d53314cae04908df9d97d43a0bd148b95cb25d"
+}

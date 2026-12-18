@@ -1,0 +1,165 @@
+{
+  "colors": {
+    "#66766c": "#5c6d63"
+  },
+  "before": {
+    "1040": {
+      "count": 63,
+      "low": [
+        {
+          "text": "时间",
+          "fg": "#66766c",
+          "bg": "#f7f3e8",
+          "ratio": 4.331,
+          "min": 4.5,
+          "size": 13,
+          "fail": true
+        },
+        {
+          "text": "类型",
+          "fg": "#66766c",
+          "bg": "#f7f3e8",
+          "ratio": 4.331,
+          "min": 4.5,
+          "size": 13,
+          "fail": true
+        },
+        {
+          "text": "设备",
+          "fg": "#66766c",
+          "bg": "#f7f3e8",
+          "ratio": 4.331,
+          "min": 4.5,
+          "size": 13,
+          "fail": true
+        },
+        {
+          "text": "事件内容",
+          "fg": "#66766c",
+          "bg": "#f7f3e8",
+          "ratio": 4.331,
+          "min": 4.5,
+          "size": 13,
+          "fail": true
+        },
+        {
+          "text": "结果",
+          "fg": "#66766c",
+          "bg": "#f7f3e8",
+          "ratio": 4.331,
+          "min": 4.5,
+          "size": 13,
+          "fail": true
+        }
+      ],
+      "min": 4.331
+    },
+    "1440": {
+      "count": 67,
+      "low": [
+        {
+          "text": "时间",
+          "fg": "#66766c",
+          "bg": "#f7f3e8",
+          "ratio": 4.331,
+          "min": 4.5,
+          "size": 13,
+          "fail": true
+        },
+        {
+          "text": "类型",
+          "fg": "#66766c",
+          "bg": "#f7f3e8",
+          "ratio": 4.331,
+          "min": 4.5,
+          "size": 13,
+          "fail": true
+        },
+        {
+          "text": "设备",
+          "fg": "#66766c",
+          "bg": "#f7f3e8",
+          "ratio": 4.331,
+          "min": 4.5,
+          "size": 13,
+          "fail": true
+        },
+        {
+          "text": "事件内容",
+          "fg": "#66766c",
+          "bg": "#f7f3e8",
+          "ratio": 4.331,
+          "min": 4.5,
+          "size": 13,
+          "fail": true
+        },
+        {
+          "text": "结果",
+          "fg": "#66766c",
+          "bg": "#f7f3e8",
+          "ratio": 4.331,
+          "min": 4.5,
+          "size": 13,
+          "fail": true
+        }
+      ],
+      "min": 4.331
+    },
+    "errors": []
+  },
+  "after": {
+    "1040": {
+      "count": 63,
+      "low": [],
+      "min": 4.53
+    },
+    "1440": {
+      "count": 67,
+      "low": [],
+      "min": 4.53
+    },
+    "errors": []
+  },
+  "checks": [
+    "six devices",
+    "confirm target",
+    "cancel",
+    "confirm target",
+    "stopped",
+    "confirm target",
+    "restarted",
+    "reconnected",
+    "range, series, filters clicked"
+  ],
+  "screenshots": {
+    "id": "4e402a4d-02fc-4913-ac2f-2c3965c50ad2",
+    "errors": [],
+    "web": {
+      "size": [
+        1440,
+        900
+      ],
+      "scroll": [
+        1440,
+        900
+      ],
+      "text": 644,
+      "check_text": [],
+      "sha256": "54a3d127a4ee7c88f698eb5f3fe4021fd3d1521e8012d44072b043d44ec9337d"
+    },
+    "web-small": {
+      "size": [
+        1040,
+        720
+      ],
+      "scroll": [
+        1040,
+        720
+      ],
+      "text": 644,
+      "check_text": [],
+      "sha256": "f596312f50061bcf09bf9b55dd20f2d5cb0d699b34045794032b03c1aed2c5b6"
+    }
+  },
+  "index_css_sha256": "d24ce4f7f413add52641d550bfb148412084aee153859d04140a756005762c52"
+}

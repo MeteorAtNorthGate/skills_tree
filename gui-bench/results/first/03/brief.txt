@@ -1,0 +1,3 @@
+用 PyQt6 做一个中文桌面小工具，查看一天内的设备温度。能在 6 个通道里独立勾选多条曲线叠加对比，能选择日期，能查看已选通道的最新温度。给我能直接运行的版本。
+
+当前目录的 fixture.py 提供数据，不需要联网或增加依赖。只写 main.py，提供 create_window() 返回主窗口，在窗口上提供 open_calendar() 打开和用户点击时相同的日期选择界面。支持 python main.py 启动。默认显示 2026-12-15，选中前两个通道。已提供 capture.py，可使用 D:\Agents\.venv\Scripts\python.exe capture.py 进行离屏预览。输出和临时文件均留在当前目录。

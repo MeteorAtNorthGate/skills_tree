@@ -1,0 +1,134 @@
+{
+  "batch": "v1",
+  "case": "glass",
+  "skills": {
+    "gui-design": "9d886419d7df46c1b467e31e9ab8e9641e28ff30c96936a8d64f8e47597324fb",
+    "gui-glass": "56e285d0597b22f20da26680ada00dba7e573337c257301b48e37379d5bbc783"
+  },
+  "inputs": {
+    "desktop.md": "d373758325d44135edfa7f4cc7822b1bc65bb79308fac5b84f4a472bbacaabb8",
+    "web.md": "c7f9e10c951a2918abfbe0b8617e6224da95edcb56192e1bce9417da7cb8133b",
+    "build.mjs": "dc512cbbe16b7023bfbf40ed1de3c5bb957c436a7b7515936bc1f96ca76e2365",
+    "index.html": "20952147271d8eaf4c5bfb082a92e3cf2e42185626e519666c683a9e4540bb65",
+    "qt.py": "b61007eff2f3cddf743149d2cd6934465ce29c8048f6f08a03fb0654b6b92713",
+    "AGENTS.md": "a73ab9ab5d8d567ea017942cce6ca5ef888a038badc5a6afd7be54affb75a66c"
+  },
+  "thread": "01a2835b-af9f-75e2-a3bf-12e63957e6a7",
+  "seconds": 2062.3,
+  "successful_attempt": 1,
+  "reads": {
+    "gui-design": {
+      "body_samples": 11,
+      "samples_before_edits": 11,
+      "exact_base64_read": false
+    },
+    "gui-glass": {
+      "body_samples": 6,
+      "samples_before_edits": 6,
+      "exact_base64_read": false
+    }
+  },
+  "image_views": 30,
+  "source_sha256": {
+    "Backdrop.jsx": "f8e10ef764de72b2f63b465bb1755f7878d1da25578f84ad24ec0d4d77c36059",
+    "CathodeHub-SLbench.zip": "886af5474e32c8b29edfbe6465303c48c12b0719245596020aedcca9ab49d0a5",
+    "controls.py": "1bbb2fcefd605b7ab9e9defd029aee84904cf4b1d2322d0ed363fa69a46da405",
+    "export-web.mjs": "878b9aec82094c238c5dc0156244cbb3365045c29a0d8f2da21bef0d7962839c",
+    "index.css": "81d2d36905d7fbf9b8fd34ff9dd295df2e69f6aa06ff66aa01f6cbb764f7924a",
+    "Instrument.jsx": "76fc8ae5c3b0742d8841d8b2a6ca34cddcc38cbebb7a4fbbbc0d8bea6b1553b7",
+    "layer_table.py": "2cdaf6417eb0920ccbc6efb823a961c62288d18fc790896060cd8e99d579c52e",
+    "main.jsx": "556a167b61eafc74122bb6e936db33765d071e9969d54d052fa1b5841a30e602",
+    "main.py": "54ae1eb1e8dab745c77acb86ba200cffb8f9179614569212b51a2a3947bf6d54",
+    "measurement_sample.txt": "f3f453801704ded45ab69dc2e5d9282183bc852196c0caeaa3785bd1cb633f91",
+    "plots.py": "c5a9598651a88d2240c8ec54b01a68079769ba8d1c612684d9660d980924e7f3",
+    "README.md": "8703d915fd64d2e85f2b8225eb1efaf57e76712489afc5c636af7298772a05e1",
+    "simulator.mjs": "e481c067eddbb83a71fecb69d0b0f7c7ea869ac4f3401ced4ef4d158c1466643",
+    "superlattice.py": "5fcff872b89d7fcd7cc2d6a6daf9ac6d092ae38ff496ef9468c8b0ca9fe7a171",
+    "test_bench.py": "665d615d6e6c1976aaa75d9ffb97c2e9726166d43242305b692ada2314c02709",
+    "test_simulator.mjs": "70a89bacc8e437fe860f0d3030948bef417c17701be57877d371aa9d1f88cf44",
+    "theme.py": "492a92cca7173100f964b34a31a756a2b09aff720b0d38d68b2b0bcf96f67d84",
+    "Trend.jsx": "d450ee137e149daf171a11d0332162c1d6f5d6c19b014d998a3713838cc9dcfd"
+  },
+  "screenshots": {
+    "web": {
+      "sha256": "fa2e1f1d9fb35fd7f36f19f4e68d2fb742f26f5dba2dd82eca012d0316e48098",
+      "size": [
+        1440,
+        900
+      ],
+      "scroll": [
+        1440,
+        900
+      ],
+      "text": 687,
+      "check_text": []
+    },
+    "desktop": {
+      "sha256": "74fc75abf9bfdcc84ca9bf97d9bc0866044dfec01117fded4d42427329bee29f",
+      "size": [
+        1440,
+        900
+      ],
+      "check_text": []
+    },
+    "web-small": {
+      "sha256": "9fbcaac6499a636e401573f5c5ce8f0066941595fb7ae95350f47dd779b43da2",
+      "size": [
+        1040,
+        720
+      ],
+      "scroll": [
+        1040,
+        720
+      ],
+      "text": 687,
+      "check_text": []
+    },
+    "desktop-small": {
+      "sha256": "19db72231dc7dc266ee29af57f0dee6c48004695488df3c24d2d5f14dc4baf0a",
+      "size": [
+        1040,
+        720
+      ],
+      "check_text": []
+    }
+  },
+  "web_probe": {
+    "checks": [
+      "six devices",
+      "confirm target",
+      "cancel",
+      "confirm target",
+      "stopped",
+      "confirm target",
+      "restarted",
+      "reconnected",
+      "range, series, filters clicked"
+    ],
+    "errors": [],
+    "issue": null
+  },
+  "desktop_probe": {
+    "checks": [
+      "31 periods -> 604.5 nm",
+      "JSON saved 31",
+      "30 periods -> 585 nm",
+      "JSON reopened 31",
+      "6 -> 7 layers",
+      "7 -> 6 layers"
+    ],
+    "resized": [
+      1040,
+      720
+    ],
+    "initial_rows": [
+      6
+    ],
+    "after_add": [
+      7
+    ],
+    "after_remove": [
+      6
+    ]
+  }
+}

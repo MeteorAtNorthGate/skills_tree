@@ -1,0 +1,68 @@
+{
+  "case": "03",
+  "skills": {
+    "gui-first-pass": "c4286f8664370eb11afbaa710c8b8ed389abdd53c92c6d2f15570c44f1ccdbf8",
+    "gui-sakura-glass": "65ac1036b6e054622d082c37019c054449da04bfe976218072fc5645e6f68981"
+  },
+  "inputs": {
+    "brief.txt": "026cc3d6b0fdf8556b1adc00924a8c3863fce0a1189248df3cfb1a7d303b0c4c",
+    "capture.py": "e608d75e93a319185876b4c270fda260e523dec76f116b2bfe8573d0aa5c6260",
+    "fixture.py": "cfe51b07096592c355e7cf1d292a0304b4f94e47562a8ad4096c847527a68df9"
+  },
+  "exit": 0,
+  "seconds": 352.6,
+  "main": "765b5085f5de13e2891c254c2f5563f6812437832e2326f7c6fe5f0dba73ab15",
+  "parent": "01a282fd-6eea-7f90-b4eb-db8fa9d1ee10",
+  "child": "01a282fd-a930-7ca0-b060-b84fe257683e",
+  "trace": {
+    "images_seen": 15,
+    "listed": [
+      "gui-first-pass",
+      "gui-sakura-glass"
+    ],
+    "body_seen": [
+      "gui-first-pass",
+      "gui-sakura-glass"
+    ],
+    "turns": 1,
+    "fork_turns": "none",
+    "model": "gpt-6.3-astra",
+    "effort": "high"
+  },
+  "qt": "6.12.0",
+  "pyqt": "6.12.1",
+  "screen": {
+    "name": "Desktop",
+    "x": 0,
+    "y": 0,
+    "width": 1920,
+    "height": 1080,
+    "logicalDpi": 96,
+    "devicePixelRatio": 1.0
+  },
+  "images": {
+    "main": {
+      "sha256": "b20ea147f87e2e217cbf0ca5d289a1746ddf2789618b230991e6fa2c00a065c2",
+      "size": [
+        1180,
+        760
+      ]
+    },
+    "calendar": {
+      "sha256": "8c27f05c4aed3cba4c6a7c84b45ecf7dd10f1b6cc9cf8f51c248a7f737aad3c3",
+      "size": [
+        1180,
+        760
+      ]
+    },
+    "narrow": {
+      "sha256": "192eb18da3394a582201669129cb02f44f7e75f15412208e6b518d5b7b11a5ac",
+      "size": [
+        960,
+        660
+      ]
+    }
+  },
+  "cli": "0.178.0",
+  "date": "2026-12-17"
+}

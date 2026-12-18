@@ -1,0 +1,129 @@
+{
+  "batch": "v1",
+  "case": "art-nouveau",
+  "skills": {
+    "gui-design": "9d886419d7df46c1b467e31e9ab8e9641e28ff30c96936a8d64f8e47597324fb",
+    "gui-art-nouveau": "93ab711e94af632c42f002f29d2cc1d8e7e07ce6b55aebcf1115443ebf5cad45"
+  },
+  "inputs": {
+    "desktop.md": "d373758325d44135edfa7f4cc7822b1bc65bb79308fac5b84f4a472bbacaabb8",
+    "web.md": "c7f9e10c951a2918abfbe0b8617e6224da95edcb56192e1bce9417da7cb8133b",
+    "build.mjs": "dc512cbbe16b7023bfbf40ed1de3c5bb957c436a7b7515936bc1f96ca76e2365",
+    "index.html": "20952147271d8eaf4c5bfb082a92e3cf2e42185626e519666c683a9e4540bb65",
+    "qt.py": "b61007eff2f3cddf743149d2cd6934465ce29c8048f6f08a03fb0654b6b92713",
+    "AGENTS.md": "34712e58a05f64b972fece7d1fdf67d146b593b4095966ecff40f707ab572871"
+  },
+  "thread": "01a283ee-f9c7-7042-b0dd-ed8b3f4495d9",
+  "seconds": 1736.7,
+  "successful_attempt": 1,
+  "reads": {
+    "gui-design": {
+      "body_samples": 11,
+      "samples_before_edits": 11,
+      "exact_base64_read": false
+    },
+    "gui-art-nouveau": {
+      "body_samples": 6,
+      "samples_before_edits": 6,
+      "exact_base64_read": false
+    }
+  },
+  "image_views": 25,
+  "source_sha256": {
+    "art.py": "acdb0ad4cd9ccfded19a0f6fe9add1af68a62406f6a7ddfdf74587bc89cee269",
+    "charts.py": "696f1f9933dfa3bb8fe7c9ca6fa8d76227c9934030e92068f752667e6f8804a1",
+    "editor.py": "eb8438f9c69d315f659ce19e999b0ec640a0590d3bf2620dc4d4c3c54cba5a66",
+    "History.jsx": "eaa8a229a403affa93d0f97700c3af69fc27f5b4c68116970e04030567c6f5be",
+    "index.css": "3bd8fcea21efe91fe04a174dff96a7dc5e98a74ac52aaab3a23169147049d388",
+    "lab.mjs": "a66f81adeb103f6e023f7d0e5f7ab192d2b0b5128ed4aec9196736c7b8c6b72a",
+    "main.jsx": "cab16b7034c097a94ff854368f5a729b7ba09149ab29701f90fd6f46f840fb1c",
+    "main.py": "82521e2426666583ecf2db0a4baaa29dbf46bd5c49ed62181be9b6df2ca9bdbf",
+    "measurement-example.txt": "32c248c564931b8d28ef15ad004598254b07d0e089376366024aa4d7ead583c9",
+    "ornaments.jsx": "1bcff825deea851fa28281d2e3f0f40d41c96b253971f349664e723de9feede2",
+    "superlattice.py": "8a01179833c4df6a6a65bca5d5422694f685ab16691eab19ca9233a9d47aad07",
+    "theme.py": "da541153c8aea21acf8eea0ee8816597083e0ac07ac97d8386c3d975231e8ca6",
+    "widgets.py": "a2772d8646529ffdd7ad5259682eb1a60329d2f22f2ee727ca50f12364585779"
+  },
+  "screenshots": {
+    "web": {
+      "sha256": "438ca1aa515986dad9856394d80a1970a45f383a2baf6a390eb7c80c59ae80e2",
+      "size": [
+        1440,
+        900
+      ],
+      "scroll": [
+        1440,
+        900
+      ],
+      "text": 644,
+      "check_text": []
+    },
+    "desktop": {
+      "sha256": "f078768d71cb412a92f23d482e17d2755ce6f56db8a3bb4b8989858cd9b5c39f",
+      "size": [
+        1440,
+        900
+      ],
+      "check_text": []
+    },
+    "web-small": {
+      "sha256": "e4c10461f202574ccaf6f6d42df6090a5a275a43993da7c2a54499a31cd287b9",
+      "size": [
+        1040,
+        720
+      ],
+      "scroll": [
+        1040,
+        720
+      ],
+      "text": 644,
+      "check_text": []
+    },
+    "desktop-small": {
+      "sha256": "7d68f7000e61b7118e22c679e65223408c97b69ea951409534d01b23d72fca6c",
+      "size": [
+        1040,
+        720
+      ],
+      "check_text": []
+    }
+  },
+  "web_probe": {
+    "checks": [
+      "six devices",
+      "confirm target",
+      "cancel",
+      "confirm target",
+      "stopped",
+      "confirm target",
+      "restarted",
+      "reconnected",
+      "range, series, filters clicked"
+    ],
+    "errors": [],
+    "issue": null
+  },
+  "desktop_probe": {
+    "checks": [
+      "31 periods -> 604.5 nm",
+      "JSON saved 31",
+      "30 periods -> 585 nm",
+      "JSON reopened 31",
+      "6 -> 7 layers",
+      "7 -> 6 layers"
+    ],
+    "resized": [
+      1040,
+      720
+    ],
+    "initial_rows": [
+      6
+    ],
+    "after_add": [
+      7
+    ],
+    "after_remove": [
+      6
+    ]
+  }
+}

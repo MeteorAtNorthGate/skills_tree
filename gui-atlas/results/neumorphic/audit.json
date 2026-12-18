@@ -1,0 +1,132 @@
+{
+  "batch": "v1",
+  "case": "neumorphic",
+  "skills": {
+    "gui-design": "9d886419d7df46c1b467e31e9ab8e9641e28ff30c96936a8d64f8e47597324fb",
+    "gui-neumorphic": "c243b43e405653873c7503a89dd9159b19809eca316577c246d54d2d84b0b6ec"
+  },
+  "inputs": {
+    "desktop.md": "d373758325d44135edfa7f4cc7822b1bc65bb79308fac5b84f4a472bbacaabb8",
+    "web.md": "c7f9e10c951a2918abfbe0b8617e6224da95edcb56192e1bce9417da7cb8133b",
+    "build.mjs": "dc512cbbe16b7023bfbf40ed1de3c5bb957c436a7b7515936bc1f96ca76e2365",
+    "index.html": "20952147271d8eaf4c5bfb082a92e3cf2e42185626e519666c683a9e4540bb65",
+    "qt.py": "b61007eff2f3cddf743149d2cd6934465ce29c8048f6f08a03fb0654b6b92713",
+    "AGENTS.md": "dc4632e73533c0fed244a08bc37a1182092698a5f925aedd815b1fd84d747305"
+  },
+  "thread": "01a2837b-5225-7990-8248-98ad98b16486",
+  "seconds": 1948.7,
+  "successful_attempt": 1,
+  "reads": {
+    "gui-design": {
+      "body_samples": 11,
+      "samples_before_edits": 11,
+      "exact_base64_read": false
+    },
+    "gui-neumorphic": {
+      "body_samples": 6,
+      "samples_before_edits": 6,
+      "exact_base64_read": false
+    }
+  },
+  "image_views": 29,
+  "source_sha256": {
+    "check_desktop.py": "33cf4c267d3687b9ddf7ccb68ef1bc2818261a30786bbd8d8d2fd346eb469bc6",
+    "check_web.mjs": "9fe2bba99647d60a88e24bdd6c2619715c385b783eac37c0ea5d777b79fe608b",
+    "controls.py": "745e8ebb615cfa3846413485fb767a02ec6d885935d2bd7221b909668fd57f10",
+    "index.css": "5c9bf89655798c31c69f5dc50b96ff236daa600640f934c4d96d8d19f5bd6509",
+    "Instruments.jsx": "30136044b4f0bad163be3e197d777d1f6a5ae2313b4104f67beda2bde2735cfb",
+    "lab.mjs": "cc653cdb7390088559696b3afb0fcd36228bb37df4427399ef0a3382cce0a34a",
+    "main.jsx": "92ac468766fed59e107627ada05d3a6afd806920fb86f19385dd3e0b886f04aa",
+    "main.py": "167fc480c6d46295ca427260e11942c620395222393603562b13a214b62428bb",
+    "plots.py": "cdb99f880868ef0d92e2ae4c936c3a9bedf880719f412adc2bd0cf9aca2ca613",
+    "README.md": "f3724e464338f440e88e43a4d517eaa1c9178d2febe13d2914dc5905dd9d610d",
+    "sample_qcl.json": "2a25c1886ef2bac7114c82b24fcaeea07316932fd4428087cd6629a73fa6bb95",
+    "sample_xrd.txt": "19eae629dad72f0163dc197f6a809e4f48e02439ae3ded7e3db8684650d34bda",
+    "summary.py": "d848105f12583c4448ea4d06edb30d5e125af31684cf87f4eeab4fe6bb02fd75",
+    "superlattice.py": "377a03b27711bcac80b2e6a6bd7576eb6224db97bff3a6a9151ea3c960a32562",
+    "theme.py": "3e1b18c3f11748cde058e6eacf656f21d6494734234a661dfd6f6010dba9bcee",
+    "web_test.jsx": "57b4d74d0f4f5eb9b77649a7c69687eda287effca218c646038cdbbdaed89557"
+  },
+  "screenshots": {
+    "web": {
+      "sha256": "ce045c265b00d0bec65020021e54b35e010fb23e19986c934a9ab49957edad75",
+      "size": [
+        1440,
+        900
+      ],
+      "scroll": [
+        1440,
+        900
+      ],
+      "text": 668,
+      "check_text": []
+    },
+    "desktop": {
+      "sha256": "cb34f79a98de665b6ccec33b869e34390cb9299a21a38598e596cba37b410001",
+      "size": [
+        1440,
+        900
+      ],
+      "check_text": []
+    },
+    "web-small": {
+      "sha256": "8c1d90b837ad13b4bfeabb9d7b0c8c1631dbc43a1e0b50aa34ef22c0fca30387",
+      "size": [
+        1040,
+        720
+      ],
+      "scroll": [
+        1040,
+        720
+      ],
+      "text": 659,
+      "check_text": []
+    },
+    "desktop-small": {
+      "sha256": "1a619a23bfb05faa521cd180c0a9de9de257c8b2a6daad80df9ef2a0aac9fabe",
+      "size": [
+        1040,
+        720
+      ],
+      "check_text": []
+    }
+  },
+  "web_probe": {
+    "checks": [
+      "six devices",
+      "confirm target",
+      "cancel",
+      "confirm target",
+      "stopped",
+      "confirm target",
+      "restarted",
+      "reconnected",
+      "range, series, filters clicked"
+    ],
+    "errors": [],
+    "issue": null
+  },
+  "desktop_probe": {
+    "checks": [
+      "31 periods -> 604.5 nm",
+      "JSON saved 31",
+      "30 periods -> 585 nm",
+      "JSON reopened 31",
+      "6 -> 7 layers",
+      "7 -> 6 layers"
+    ],
+    "resized": [
+      1040,
+      720
+    ],
+    "initial_rows": [
+      6
+    ],
+    "after_add": [
+      7
+    ],
+    "after_remove": [
+      6
+    ]
+  }
+}

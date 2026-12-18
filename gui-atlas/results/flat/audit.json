@@ -1,0 +1,131 @@
+{
+  "batch": "v1",
+  "case": "flat",
+  "skills": {
+    "gui-design": "9d886419d7df46c1b467e31e9ab8e9641e28ff30c96936a8d64f8e47597324fb",
+    "gui-flat": "9d9e93584516886a1fd41c73c25923c916eef4b3e4dcad3d6ab0b2924ad0f43b"
+  },
+  "inputs": {
+    "desktop.md": "d373758325d44135edfa7f4cc7822b1bc65bb79308fac5b84f4a472bbacaabb8",
+    "web.md": "c7f9e10c951a2918abfbe0b8617e6224da95edcb56192e1bce9417da7cb8133b",
+    "build.mjs": "dc512cbbe16b7023bfbf40ed1de3c5bb957c436a7b7515936bc1f96ca76e2365",
+    "index.html": "20952147271d8eaf4c5bfb082a92e3cf2e42185626e519666c683a9e4540bb65",
+    "qt.py": "b61007eff2f3cddf743149d2cd6934465ce29c8048f6f08a03fb0654b6b92713",
+    "AGENTS.md": "7afe048443b178a0f6342c044e9d90769c6fb72a217f538b925021bed388ef27"
+  },
+  "thread": "01a2835b-1737-75c0-a76e-6dda242a78a7",
+  "seconds": 2007.3,
+  "successful_attempt": 2,
+  "reads": {
+    "gui-design": {
+      "body_samples": 11,
+      "samples_before_edits": 11,
+      "exact_base64_read": false
+    },
+    "gui-flat": {
+      "body_samples": 6,
+      "samples_before_edits": 6,
+      "exact_base64_read": false
+    }
+  },
+  "image_views": 43,
+  "source_sha256": {
+    "bench.mjs": "2d27267cfa77252175f56eba274c6f11b7fc2448c0d28f82a806a9e6d3cb9bc9",
+    "bench.test.mjs": "730b318454cc80dcbc7ca0da04cb0a738a6783417fe788c5abb45ba6439e1fc6",
+    "CathodeHub.html": "56ba3b128600601d98c95e4fc1b6ffb1950de9639ed4bfbab23adb139b0b637c",
+    "controls.py": "d4c12ad27d5b06399c20a5baa7c15298397b66eb21fc12d9037dcd4007842677",
+    "index.css": "ab14fcceca4d0de958e4bd08e9f7191f4ca2129f1d54d024e0fd8d9dbabc584d",
+    "main.jsx": "e89377c9dd67c1f9bbe8bfa8a9ae9d12b3495ceb841f990d26559c5a6019b4a1",
+    "main.py": "cd89a67663d87d5cb4fb947542eb277e1ad966b50feb08c62d3139bed16fa8a7",
+    "measurement.txt": "7247630adca722e2cabc37cf4f163d398b4397a132438d7fea4a949734495bd2",
+    "offline.mjs": "fa393d6e6f5b4993bc7c72406ce1fbac18ff760a938e27b45eb117614fd1aa83",
+    "plots.py": "503a9aa3d30eac94e0a821c3486f9eff50b1d9e6ab9af264589599e922a11246",
+    "QCL-example.json": "4d9ed8e51d834cc6508ffb18fd99edc5fcbb46547d7f330bb5704049eaaa3506",
+    "README.md": "6a9fbfd85d2f698f1fdedb96dd5285646efdf87ff6b66731220a61c28c7a6c2e",
+    "structure.py": "299def0b5fbe602ef4a258b45736c19e9c3b367befa4c586380a4189b9529513",
+    "test_slbench.py": "6a8f37bc6ad30b71df9c1c5c28aaa8adef7cd44a2e138abe408421aff6015d33",
+    "theme.py": "9d8e4a4695e27c11d323e1c526a6a51884895817410768cdd3476ec279b46827"
+  },
+  "screenshots": {
+    "web": {
+      "sha256": "79d810824ab1bac9426b2653ecd6e308be7b1c1d170f9275e9fd1a22acb4b008",
+      "size": [
+        1440,
+        900
+      ],
+      "scroll": [
+        1440,
+        900
+      ],
+      "text": 623,
+      "check_text": []
+    },
+    "desktop": {
+      "sha256": "1f13100d34368b35df46b910f0808bd8b007dcae27356d2489ca30b9a854312b",
+      "size": [
+        1440,
+        900
+      ],
+      "check_text": []
+    },
+    "web-small": {
+      "sha256": "6ff603070c832ede7fe98db27282becd7244bd7f7b5ca820a78df06544c9f0e4",
+      "size": [
+        1040,
+        720
+      ],
+      "scroll": [
+        1040,
+        720
+      ],
+      "text": 623,
+      "check_text": []
+    },
+    "desktop-small": {
+      "sha256": "ab1bc053af552fc2e36dc1cc94485418df91e12e039e5b825656269ddca37b16",
+      "size": [
+        1040,
+        720
+      ],
+      "check_text": []
+    }
+  },
+  "web_probe": {
+    "checks": [
+      "six devices",
+      "confirm target",
+      "cancel",
+      "confirm target",
+      "stopped",
+      "confirm target",
+      "restarted",
+      "reconnected",
+      "range, series, filters clicked"
+    ],
+    "errors": [],
+    "issue": null
+  },
+  "desktop_probe": {
+    "checks": [
+      "31 periods -> 604.5 nm",
+      "JSON saved 31",
+      "30 periods -> 585 nm",
+      "JSON reopened 31",
+      "6 -> 7 layers",
+      "7 -> 6 layers"
+    ],
+    "resized": [
+      1040,
+      720
+    ],
+    "initial_rows": [
+      6
+    ],
+    "after_add": [
+      7
+    ],
+    "after_remove": [
+      6
+    ]
+  }
+}

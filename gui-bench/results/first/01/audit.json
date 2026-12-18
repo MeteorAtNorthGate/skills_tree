@@ -1,0 +1,59 @@
+{
+  "case": "01",
+  "skills": {},
+  "inputs": {
+    "brief.txt": "026cc3d6b0fdf8556b1adc00924a8c3863fce0a1189248df3cfb1a7d303b0c4c",
+    "capture.py": "e608d75e93a319185876b4c270fda260e523dec76f116b2bfe8573d0aa5c6260",
+    "fixture.py": "cfe51b07096592c355e7cf1d292a0304b4f94e47562a8ad4096c847527a68df9"
+  },
+  "exit": 0,
+  "seconds": 305.56,
+  "main": "2d95fece52a3fbdcf9e814ff604e03bf51610a05cc0b09205e9885d3b5f30799",
+  "parent": "01a282fd-6ed3-7ff3-9d97-4db8755db288",
+  "child": "01a282fd-9a9b-7511-93f7-a2e91471c0ca",
+  "trace": {
+    "images_seen": 11,
+    "listed": [],
+    "body_seen": [],
+    "turns": 1,
+    "fork_turns": "none",
+    "model": "gpt-6.3-astra",
+    "effort": "high"
+  },
+  "qt": "6.12.0",
+  "pyqt": "6.12.1",
+  "screen": {
+    "name": "Desktop",
+    "x": 0,
+    "y": 0,
+    "width": 1920,
+    "height": 1080,
+    "logicalDpi": 96,
+    "devicePixelRatio": 1.0
+  },
+  "images": {
+    "main": {
+      "sha256": "396ed927800ed7e8c0d781e1dec3148da73fb9384e593c57a0dae834d2e135c2",
+      "size": [
+        1180,
+        760
+      ]
+    },
+    "calendar": {
+      "sha256": "258e91bd379d15cdc7cd49bec1a32cd448b7e226122a7b4ddb25cedd96e7fd88",
+      "size": [
+        1180,
+        760
+      ]
+    },
+    "narrow": {
+      "sha256": "361ab4c66b392f89c9baa6a20bb342a5f1f78f4ad0614fddc707046c9aad2818",
+      "size": [
+        960,
+        660
+      ]
+    }
+  },
+  "cli": "0.178.0",
+  "date": "2026-12-17"
+}

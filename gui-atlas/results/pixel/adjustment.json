@@ -1,0 +1,112 @@
+{
+  "colors": {
+    "#148556": "#117349",
+    "#c1372c": "#b12d24"
+  },
+  "before": {
+    "1040": {
+      "count": 71,
+      "low": [
+        {
+          "text": "在线",
+          "fg": "#148556",
+          "bg": "#fff1b9",
+          "ratio": 4.101,
+          "min": 4.5,
+          "size": 12,
+          "fail": true
+        },
+        {
+          "text": "告警",
+          "fg": "#c1372c",
+          "bg": "#ffe1da",
+          "ratio": 4.424,
+          "min": 4.5,
+          "size": 12,
+          "fail": true
+        }
+      ],
+      "min": 4.101
+    },
+    "1440": {
+      "count": 74,
+      "low": [
+        {
+          "text": "在线",
+          "fg": "#148556",
+          "bg": "#fff1b9",
+          "ratio": 4.101,
+          "min": 4.5,
+          "size": 13,
+          "fail": true
+        },
+        {
+          "text": "告警",
+          "fg": "#c1372c",
+          "bg": "#ffe1da",
+          "ratio": 4.424,
+          "min": 4.5,
+          "size": 13,
+          "fail": true
+        }
+      ],
+      "min": 4.101
+    },
+    "errors": []
+  },
+  "after": {
+    "1040": {
+      "count": 71,
+      "low": [],
+      "min": 5.188
+    },
+    "1440": {
+      "count": 74,
+      "low": [],
+      "min": 5.188
+    },
+    "errors": []
+  },
+  "checks": [
+    "six devices",
+    "confirm target",
+    "cancel",
+    "confirm target",
+    "stopped",
+    "confirm target",
+    "restarted",
+    "reconnected",
+    "range, series, filters clicked"
+  ],
+  "screenshots": {
+    "id": "a0ea16a2-6cdc-4d2b-ba7a-c11d85824bc5",
+    "errors": [],
+    "web": {
+      "size": [
+        1440,
+        900
+      ],
+      "scroll": [
+        1440,
+        900
+      ],
+      "text": 663,
+      "check_text": [],
+      "sha256": "33ad8861e3d14a0410a6d4896ff7371fd85ab561ea526c26039d8d0651147dfd"
+    },
+    "web-small": {
+      "size": [
+        1040,
+        720
+      ],
+      "scroll": [
+        1040,
+        720
+      ],
+      "text": 663,
+      "check_text": [],
+      "sha256": "3503c2eccc3e6aeeabc6427710992eb9c332e2945000a0cbd42aa244ac64de66"
+    }
+  },
+  "index_css_sha256": "9a3b7d75684cca14cc82e2acec432e13ac2984bd9485fe9e485f2671fc82e034"
+}

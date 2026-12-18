@@ -1,0 +1,131 @@
+{
+  "batch": "v1",
+  "case": "editorial",
+  "skills": {
+    "gui-design": "9d886419d7df46c1b467e31e9ab8e9641e28ff30c96936a8d64f8e47597324fb",
+    "gui-editorial": "b5a129719922cf35e8d6f1ed7d2e3bcb5601635fe26987e12f6c06e16ae3855f"
+  },
+  "inputs": {
+    "desktop.md": "d373758325d44135edfa7f4cc7822b1bc65bb79308fac5b84f4a472bbacaabb8",
+    "web.md": "c7f9e10c951a2918abfbe0b8617e6224da95edcb56192e1bce9417da7cb8133b",
+    "build.mjs": "dc512cbbe16b7023bfbf40ed1de3c5bb957c436a7b7515936bc1f96ca76e2365",
+    "index.html": "20952147271d8eaf4c5bfb082a92e3cf2e42185626e519666c683a9e4540bb65",
+    "qt.py": "b61007eff2f3cddf743149d2cd6934465ce29c8048f6f08a03fb0654b6b92713",
+    "AGENTS.md": "7a4fb9ea3217f205aab60ce7bb3c4ba290a5869916c72789f20085d7509a1e84"
+  },
+  "thread": "01a283cc-285f-7431-98ab-3bbc17f3d930",
+  "seconds": 1734.4,
+  "successful_attempt": 1,
+  "reads": {
+    "gui-design": {
+      "body_samples": 11,
+      "samples_before_edits": 11,
+      "exact_base64_read": true
+    },
+    "gui-editorial": {
+      "body_samples": 6,
+      "samples_before_edits": 6,
+      "exact_base64_read": true
+    }
+  },
+  "image_views": 28,
+  "source_sha256": {
+    "editor.py": "45e6322a41ca571d1b55943ecdc2b528a266399c518ee2cf86dce7e6e03f898c",
+    "figures.py": "6a4ecff04daf6872369e30106d8d8f211fccb01c18b78bc996aad04ced0ca748",
+    "History.jsx": "1ddb0599c8ab50471f3c0db6024a3d9b3f8ed79d3581a0356baf2a9cd625bbd7",
+    "index.css": "f889d247ec03fd60651cafd42469dc5beac1dc6d01afe7fdea32244048bd0805",
+    "Instruments.jsx": "2b38a40b7e57cba2ffa37d8db4779edcec54cbe4baa112117a31d2d12eb0969d",
+    "lattice.py": "707621bfb8d83b186bdcdd3d129b757b5b6b5429beda9fa844525d6bd67295ed",
+    "main.jsx": "78679250cace43995ac2d1c96863d42018d0f1049796440de60610c845ab435e",
+    "main.py": "6adcfc9b72eadcc26b55f7495065466e64bca1f9fd35a140c4c2f4c7d91a59e0",
+    "measurement.txt": "dbe818fef340665c33b7c3ced1fffe6390f87c9dfa1e3a932b01596cabbaa3fd",
+    "qcl-example.json": "a455aa7da913e62c2a3bbfb3df19db04c18c4def9a3a69905b54da0a3eb6f54c",
+    "simulation.mjs": "17c69d3d782693e8e0752c1d37865b3bbcff2fcfa1c8e8d06aea5674e74594c6",
+    "summary_view.py": "7e0ef8cc4c5e35395bcea0f15267be5b0be647ea4e496149329c5b7acb186bca",
+    "test_desktop.py": "2d15f46177123a714213deabfd8574fa38b7630650ee24c1e53b98f41a0d7bf8",
+    "test_web.mjs": "de20a3dd2f1c3d968f036ac51b8b4253fe06d4fc9b5d06d09622ff66b6d3f346",
+    "theme.py": "e073b258341a31c961936270dc9b93612f8875b8a6a3adb102d6b27eeb964f5b"
+  },
+  "screenshots": {
+    "web": {
+      "sha256": "af5b9193517d52b0c865f51fdf02bafcfafd14c99c492c8b454d62db9affd251",
+      "size": [
+        1440,
+        900
+      ],
+      "scroll": [
+        1440,
+        900
+      ],
+      "text": 645,
+      "check_text": []
+    },
+    "desktop": {
+      "sha256": "49317825327cdf32cf91ba79fa155311b6f485acbaed4dfef37af5b58d9dbf4b",
+      "size": [
+        1440,
+        900
+      ],
+      "check_text": []
+    },
+    "web-small": {
+      "sha256": "aa80177a50f3f869d9321296a56ac685c4dba3b10a7380dca5b59a9a853176ef",
+      "size": [
+        1040,
+        720
+      ],
+      "scroll": [
+        1040,
+        720
+      ],
+      "text": 645,
+      "check_text": []
+    },
+    "desktop-small": {
+      "sha256": "0df20444590c754cc01a987fd10a178d11251b001ed08c586be2c1ce9e96fc9f",
+      "size": [
+        1040,
+        720
+      ],
+      "check_text": []
+    }
+  },
+  "web_probe": {
+    "checks": [
+      "six devices",
+      "confirm target",
+      "cancel",
+      "confirm target",
+      "stopped",
+      "confirm target",
+      "restarted",
+      "reconnected",
+      "range, series, filters clicked"
+    ],
+    "errors": [],
+    "issue": null
+  },
+  "desktop_probe": {
+    "checks": [
+      "31 periods -> 604.5 nm",
+      "JSON saved 31",
+      "30 periods -> 585 nm",
+      "JSON reopened 31",
+      "6 -> 7 layers",
+      "7 -> 6 layers"
+    ],
+    "resized": [
+      1040,
+      720
+    ],
+    "initial_rows": [
+      6
+    ],
+    "after_add": [
+      7
+    ],
+    "after_remove": [
+      6
+    ]
+  }
+}

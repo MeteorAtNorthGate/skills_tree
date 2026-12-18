@@ -1,0 +1,130 @@
+{
+  "batch": "v1",
+  "case": "blueprint",
+  "skills": {
+    "gui-design": "9d886419d7df46c1b467e31e9ab8e9641e28ff30c96936a8d64f8e47597324fb",
+    "gui-blueprint": "67df46dbaef2434144a3b467d52a83fb3a2811d929aa8729e3f9119b935b9034"
+  },
+  "inputs": {
+    "desktop.md": "d373758325d44135edfa7f4cc7822b1bc65bb79308fac5b84f4a472bbacaabb8",
+    "web.md": "c7f9e10c951a2918abfbe0b8617e6224da95edcb56192e1bce9417da7cb8133b",
+    "build.mjs": "dc512cbbe16b7023bfbf40ed1de3c5bb957c436a7b7515936bc1f96ca76e2365",
+    "index.html": "20952147271d8eaf4c5bfb082a92e3cf2e42185626e519666c683a9e4540bb65",
+    "qt.py": "b61007eff2f3cddf743149d2cd6934465ce29c8048f6f08a03fb0654b6b92713",
+    "AGENTS.md": "0b700cbecf9b49d3fd7b26598de791df601151a48a72a4f41660139b337da683"
+  },
+  "thread": "01a283b4-e372-7e30-8867-703c953d8975",
+  "seconds": 1727.5,
+  "successful_attempt": 1,
+  "reads": {
+    "gui-design": {
+      "body_samples": 11,
+      "samples_before_edits": 11,
+      "exact_base64_read": false
+    },
+    "gui-blueprint": {
+      "body_samples": 6,
+      "samples_before_edits": 6,
+      "exact_base64_read": false
+    }
+  },
+  "image_views": 31,
+  "source_sha256": {
+    "bench.mjs": "a4dbd57cff2638fc514195cc8c5b1b428d51924f69554e47e5ddbdf2c72ec560",
+    "bench.test.mjs": "b7bfcaa82602ab447d9a5df82172ec1708b7c4a484004c2d2e00816b916ec393",
+    "editor.py": "a0dea2de6400062658062be1c357a93a174e0fc8e15366a6847aafb2b35e60d4",
+    "index.css": "5f7f5622fa8ab92899d5e90412c55d0aa583e36d88b322fb7bcbc40328d325b3",
+    "Instruments.jsx": "2cf28996d01ad9d8933c33a709cd19d497e94744d255d2a2d07d90b1b1809f27",
+    "main.jsx": "e6978d5591ba03f401aec283687de68de6deab47787e35f6735191ae7fc992e2",
+    "main.py": "ad71f0170f5ebec9f22a13137a826d4ea47330914c786642f0bb0ae648b9c0a1",
+    "measurement.txt": "354bca1f3d51644db366cfda14e3c4cc8f8a24ca750d257ac913083074c9ea37",
+    "plots.py": "0dce2456f03deebb0dcf89379088f498fd3db0e045e01fa8e432a8a77ccff585",
+    "QCL-example.json": "e9e9acb0fe0ecfec6a5d2955e6e1636fa1d625692c7e34a38dbdbdaae1873718",
+    "README.md": "c959f8acc9972198710c574f6d2b9704931fd02703e6fd4aeb495d82da35415a",
+    "structure.py": "41f7586d36f45b8330980672e04bdc794422b6a16de8999f4b95b30ed1ad4449",
+    "test_desktop.py": "33005cde2e11a99e3c39c7aebbf735491312d76c5b216ed0bea0f8604b9452fc",
+    "theme.py": "3ff02c96ad63ebd20333128515b64dc44805b0f4beb0d5c501bddcf532fbaf7f"
+  },
+  "screenshots": {
+    "web": {
+      "sha256": "5189f3729c34f87c9ec388f25ab17e56d57274ee4ea7ca0d98b49cc1d1ee046f",
+      "size": [
+        1440,
+        900
+      ],
+      "scroll": [
+        1440,
+        900
+      ],
+      "text": 731,
+      "check_text": []
+    },
+    "desktop": {
+      "sha256": "a53617a4715e95cc39473f44347ac60483baa997e15b46d2acdce69b39901c6e",
+      "size": [
+        1440,
+        900
+      ],
+      "check_text": []
+    },
+    "web-small": {
+      "sha256": "bb22c45fbeed693ed77d86c486e7625bd094a00b0940c30daa36d494d40d0b6a",
+      "size": [
+        1040,
+        720
+      ],
+      "scroll": [
+        1040,
+        720
+      ],
+      "text": 731,
+      "check_text": []
+    },
+    "desktop-small": {
+      "sha256": "13838ff8e5738ae18ee1d8bf8d9b0cf576193bc91e45ce9bd458e3e36fe6bfd3",
+      "size": [
+        1040,
+        720
+      ],
+      "check_text": []
+    }
+  },
+  "web_probe": {
+    "checks": [
+      "six devices",
+      "confirm target",
+      "cancel",
+      "confirm target",
+      "stopped",
+      "confirm target",
+      "restarted",
+      "reconnected",
+      "range, series, filters clicked"
+    ],
+    "errors": [],
+    "issue": null
+  },
+  "desktop_probe": {
+    "checks": [
+      "31 periods -> 604.5 nm",
+      "JSON saved 31",
+      "30 periods -> 585 nm",
+      "JSON reopened 31",
+      "6 -> 7 layers",
+      "7 -> 6 layers"
+    ],
+    "resized": [
+      1040,
+      720
+    ],
+    "initial_rows": [
+      6
+    ],
+    "after_add": [
+      7
+    ],
+    "after_remove": [
+      6
+    ]
+  }
+}

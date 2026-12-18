@@ -1,0 +1,111 @@
+{
+  "colors": {
+    "#647486": "#596a7c"
+  },
+  "before": {
+    "1040": {
+      "count": 68,
+      "low": [
+        {
+          "text": "操作",
+          "fg": "#647486",
+          "bg": "#f1f5f8",
+          "ratio": 4.369,
+          "min": 4.5,
+          "size": 12.5,
+          "fail": true
+        },
+        {
+          "text": "告警",
+          "fg": "#647486",
+          "bg": "#f1f5f8",
+          "ratio": 4.369,
+          "min": 4.5,
+          "size": 12.5,
+          "fail": true
+        }
+      ],
+      "min": 4.369
+    },
+    "1440": {
+      "count": 68,
+      "low": [
+        {
+          "text": "操作",
+          "fg": "#647486",
+          "bg": "#f1f5f8",
+          "ratio": 4.369,
+          "min": 4.5,
+          "size": 13,
+          "fail": true
+        },
+        {
+          "text": "告警",
+          "fg": "#647486",
+          "bg": "#f1f5f8",
+          "ratio": 4.369,
+          "min": 4.5,
+          "size": 13,
+          "fail": true
+        }
+      ],
+      "min": 4.369
+    },
+    "errors": []
+  },
+  "after": {
+    "1040": {
+      "count": 68,
+      "low": [],
+      "min": 4.557
+    },
+    "1440": {
+      "count": 68,
+      "low": [],
+      "min": 4.557
+    },
+    "errors": []
+  },
+  "checks": [
+    "six devices",
+    "confirm target",
+    "cancel",
+    "confirm target",
+    "stopped",
+    "confirm target",
+    "restarted",
+    "reconnected",
+    "range, series, filters clicked"
+  ],
+  "screenshots": {
+    "id": "23fe6cb9-d5c2-43b6-92a2-b6b9e2941c13",
+    "errors": [],
+    "web": {
+      "size": [
+        1440,
+        900
+      ],
+      "scroll": [
+        1440,
+        900
+      ],
+      "text": 619,
+      "check_text": [],
+      "sha256": "51e76588f1aa46b8ef74976cb4dc3646aa2a424283489241406758383827cd00"
+    },
+    "web-small": {
+      "size": [
+        1040,
+        720
+      ],
+      "scroll": [
+        1040,
+        720
+      ],
+      "text": 619,
+      "check_text": [],
+      "sha256": "229569236704951521eed29cd9061070a4fd7fb1539e1e9ecb8f4ac95ef3a168"
+    }
+  },
+  "index_css_sha256": "d8c683142d99d5dd5a2e83e1c068e8ed1be860437d12df4fd0df8e01cb3b4fa7"
+}

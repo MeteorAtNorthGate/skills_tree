@@ -1,0 +1,127 @@
+{
+  "batch": "v1",
+  "case": "terminal",
+  "skills": {
+    "gui-design": "9d886419d7df46c1b467e31e9ab8e9641e28ff30c96936a8d64f8e47597324fb",
+    "gui-terminal": "0cd2b9a73dc00761252b48f27818708e107f94453aa7bf0b38980e922a31e24e"
+  },
+  "inputs": {
+    "desktop.md": "d373758325d44135edfa7f4cc7822b1bc65bb79308fac5b84f4a472bbacaabb8",
+    "web.md": "c7f9e10c951a2918abfbe0b8617e6224da95edcb56192e1bce9417da7cb8133b",
+    "build.mjs": "dc512cbbe16b7023bfbf40ed1de3c5bb957c436a7b7515936bc1f96ca76e2365",
+    "index.html": "20952147271d8eaf4c5bfb082a92e3cf2e42185626e519666c683a9e4540bb65",
+    "qt.py": "b61007eff2f3cddf743149d2cd6934465ce29c8048f6f08a03fb0654b6b92713",
+    "AGENTS.md": "f6542a7ec812c0ddb1c97480f5fdba47d6e68118f6bf02fb04c2cc2aefc2f2fb"
+  },
+  "thread": "01a283b3-374d-7f22-9f5e-618ae3b1c6be",
+  "seconds": 1634.6,
+  "successful_attempt": 1,
+  "reads": {
+    "gui-design": {
+      "body_samples": 11,
+      "samples_before_edits": 11,
+      "exact_base64_read": false
+    },
+    "gui-terminal": {
+      "body_samples": 6,
+      "samples_before_edits": 6,
+      "exact_base64_read": false
+    }
+  },
+  "image_views": 24,
+  "source_sha256": {
+    "bench.mjs": "af07d456c2cd2848b4f236771f4164e2a9cdd4ac0933f72ea21c7fbbf533ff66",
+    "index.css": "2a06b3cd3b9d0e85097d93b8c986387f267851c8803fe1e51fc787e6a990f30a",
+    "Instrument.jsx": "dfde70d4b11f23d271577b91942d747b4a37c76b0c75cce09a568ffb5b7900c8",
+    "layer_table.py": "843104fa52ad428892ee34dce62b790fbcfb6d79ac3a496c196e4510dc6a58ef",
+    "main.jsx": "1487cac097c1db6337704d82b868df20d56519520e4bf163949e03bbb6e3ab1f",
+    "main.py": "e31c3bdadeac03d3aa8e142cde0484a7f3a947b49464289117fc249a08e2a915",
+    "plots.py": "0cdb0c529a5094c8ae420ed17d689921084b088dc179c00caf4d1779b8fd788c",
+    "qcl_measurement.txt": "ef603c9f07f60d8e7b89d69083ccda8f8ec502c9059c661f714a709cf95471c5",
+    "slmodel.py": "330d60266581e19c442ec021c625a23cee0ee823009655f9d6b89552b215831f",
+    "theme.py": "194fb3ac73e07603f2ee2fcdf23eb15d7d2b0f83a8a40627f96cf1c3c0a749e2",
+    "Trend.jsx": "e64c330b4cb7f34031599755b6ff48f871f80bab7be7267c47931948ff3e065e"
+  },
+  "screenshots": {
+    "web": {
+      "sha256": "eeb1231e1ed47a4e6975a79552636eabcee2f6c72ccd7d35d32b5b55176d198c",
+      "size": [
+        1440,
+        900
+      ],
+      "scroll": [
+        1440,
+        900
+      ],
+      "text": 805,
+      "check_text": []
+    },
+    "desktop": {
+      "sha256": "ff71d2c017d3eb90c554733cf90c776173df49b8951f49a989767aba340f6ec5",
+      "size": [
+        1440,
+        900
+      ],
+      "check_text": []
+    },
+    "web-small": {
+      "sha256": "d63150ba14a606059c0d3571a267ab70e0d73fcbe85d42181e179ab326871a15",
+      "size": [
+        1040,
+        720
+      ],
+      "scroll": [
+        1040,
+        720
+      ],
+      "text": 796,
+      "check_text": []
+    },
+    "desktop-small": {
+      "sha256": "40534a2f49f38057f1bce42f90d33485473a96a1194d073f550a6096b22b96ff",
+      "size": [
+        1040,
+        720
+      ],
+      "check_text": []
+    }
+  },
+  "web_probe": {
+    "checks": [
+      "six devices",
+      "confirm target",
+      "cancel",
+      "confirm target",
+      "stopped",
+      "confirm target",
+      "restarted",
+      "reconnected",
+      "range, series, filters clicked"
+    ],
+    "errors": [],
+    "issue": null
+  },
+  "desktop_probe": {
+    "checks": [
+      "31 periods -> 604.5 nm",
+      "JSON saved 31",
+      "30 periods -> 585 nm",
+      "JSON reopened 31",
+      "6 -> 7 layers",
+      "7 -> 6 layers"
+    ],
+    "resized": [
+      1040,
+      720
+    ],
+    "initial_rows": [
+      6
+    ],
+    "after_add": [
+      7
+    ],
+    "after_remove": [
+      6
+    ]
+  }
+}

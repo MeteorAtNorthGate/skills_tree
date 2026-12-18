@@ -1,0 +1,202 @@
+{
+  "colors": {
+    "#62748e": "#566882",
+    "#078363": "#067656"
+  },
+  "before": {
+    "1040": {
+      "count": 76,
+      "low": [
+        {
+          "text": "离子泵电压",
+          "fg": "#62748e",
+          "bg": "#e7f1ff",
+          "ratio": 4.18,
+          "min": 4.5,
+          "size": 12,
+          "fail": true
+        },
+        {
+          "text": "在线",
+          "fg": "#078363",
+          "bg": "#e7f1ff",
+          "ratio": 4.154,
+          "min": 4.5,
+          "size": 12,
+          "fail": true
+        },
+        {
+          "text": "时间",
+          "fg": "#62748e",
+          "bg": "#f4f8fd",
+          "ratio": 4.467,
+          "min": 4.5,
+          "size": 12,
+          "fail": true
+        },
+        {
+          "text": "类型",
+          "fg": "#62748e",
+          "bg": "#f4f8fd",
+          "ratio": 4.467,
+          "min": 4.5,
+          "size": 12,
+          "fail": true
+        },
+        {
+          "text": "设备",
+          "fg": "#62748e",
+          "bg": "#f4f8fd",
+          "ratio": 4.467,
+          "min": 4.5,
+          "size": 12,
+          "fail": true
+        },
+        {
+          "text": "事件",
+          "fg": "#62748e",
+          "bg": "#f4f8fd",
+          "ratio": 4.467,
+          "min": 4.5,
+          "size": 12,
+          "fail": true
+        },
+        {
+          "text": "结果",
+          "fg": "#62748e",
+          "bg": "#f4f8fd",
+          "ratio": 4.467,
+          "min": 4.5,
+          "size": 12,
+          "fail": true
+        }
+      ],
+      "min": 4.154
+    },
+    "1440": {
+      "count": 76,
+      "low": [
+        {
+          "text": "离子泵电压",
+          "fg": "#62748e",
+          "bg": "#e7f1ff",
+          "ratio": 4.18,
+          "min": 4.5,
+          "size": 13,
+          "fail": true
+        },
+        {
+          "text": "在线",
+          "fg": "#078363",
+          "bg": "#e7f1ff",
+          "ratio": 4.154,
+          "min": 4.5,
+          "size": 13,
+          "fail": true
+        },
+        {
+          "text": "时间",
+          "fg": "#62748e",
+          "bg": "#f4f8fd",
+          "ratio": 4.467,
+          "min": 4.5,
+          "size": 13,
+          "fail": true
+        },
+        {
+          "text": "类型",
+          "fg": "#62748e",
+          "bg": "#f4f8fd",
+          "ratio": 4.467,
+          "min": 4.5,
+          "size": 13,
+          "fail": true
+        },
+        {
+          "text": "设备",
+          "fg": "#62748e",
+          "bg": "#f4f8fd",
+          "ratio": 4.467,
+          "min": 4.5,
+          "size": 13,
+          "fail": true
+        },
+        {
+          "text": "事件",
+          "fg": "#62748e",
+          "bg": "#f4f8fd",
+          "ratio": 4.467,
+          "min": 4.5,
+          "size": 13,
+          "fail": true
+        },
+        {
+          "text": "结果",
+          "fg": "#62748e",
+          "bg": "#f4f8fd",
+          "ratio": 4.467,
+          "min": 4.5,
+          "size": 13,
+          "fail": true
+        }
+      ],
+      "min": 4.154
+    },
+    "errors": []
+  },
+  "after": {
+    "1040": {
+      "count": 76,
+      "low": [],
+      "min": 4.671
+    },
+    "1440": {
+      "count": 76,
+      "low": [],
+      "min": 4.671
+    },
+    "errors": []
+  },
+  "checks": [
+    "six devices",
+    "confirm target",
+    "cancel",
+    "confirm target",
+    "stopped",
+    "confirm target",
+    "restarted",
+    "reconnected",
+    "range, series, filters clicked"
+  ],
+  "screenshots": {
+    "id": "eed37554-382a-4640-84ea-e6eb5d73e518",
+    "errors": [],
+    "web": {
+      "size": [
+        1440,
+        900
+      ],
+      "scroll": [
+        1440,
+        900
+      ],
+      "text": 731,
+      "check_text": [],
+      "sha256": "10da466d11c104f9c027d1d142510fdecd9b2352870c5ad12aecf06899ede568"
+    },
+    "web-small": {
+      "size": [
+        1040,
+        720
+      ],
+      "scroll": [
+        1040,
+        720
+      ],
+      "text": 731,
+      "check_text": [],
+      "sha256": "19c240fcafa8da292d32d0f327965de30554229bff64e2ed8da4bb1026033d01"
+    }
+  },
+  "index_css_sha256": "090bae78492c47d9bb72b053531e57a2740da2f60a2a95843cc12a24b7e7ef51"
+}

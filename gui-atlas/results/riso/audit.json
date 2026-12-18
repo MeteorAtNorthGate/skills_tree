@@ -1,0 +1,131 @@
+{
+  "batch": "v1",
+  "case": "riso",
+  "skills": {
+    "gui-design": "9d886419d7df46c1b467e31e9ab8e9641e28ff30c96936a8d64f8e47597324fb",
+    "gui-riso": "0481565cd7b4337ca33d155e64476adb9956c84a3491588b3d38eb7c8e940625"
+  },
+  "inputs": {
+    "desktop.md": "d373758325d44135edfa7f4cc7822b1bc65bb79308fac5b84f4a472bbacaabb8",
+    "web.md": "c7f9e10c951a2918abfbe0b8617e6224da95edcb56192e1bce9417da7cb8133b",
+    "build.mjs": "dc512cbbe16b7023bfbf40ed1de3c5bb957c436a7b7515936bc1f96ca76e2365",
+    "index.html": "20952147271d8eaf4c5bfb082a92e3cf2e42185626e519666c683a9e4540bb65",
+    "qt.py": "b61007eff2f3cddf743149d2cd6934465ce29c8048f6f08a03fb0654b6b92713",
+    "AGENTS.md": "f43870f44f2b31a560f644e5530fad9260f52d779a9dbea611d5944cbaa1de1d"
+  },
+  "thread": "01a28409-e790-7263-b73d-3eb894b6713b",
+  "seconds": 1786.1,
+  "successful_attempt": 1,
+  "reads": {
+    "gui-design": {
+      "body_samples": 11,
+      "samples_before_edits": 11,
+      "exact_base64_read": false
+    },
+    "gui-riso": {
+      "body_samples": 6,
+      "samples_before_edits": 6,
+      "exact_base64_read": false
+    }
+  },
+  "image_views": 28,
+  "source_sha256": {
+    "index.css": "99ce99012e96e769e8fd20c434e89f838bcede5c044ec6838df21ac807eb3d0f",
+    "lab.mjs": "c51514411674b70d1d772ee607f2b158054371dff9231ddbfddf8378eec8b1d8",
+    "layers.py": "15e23aa24243961d8f7b006cf1d8478d866a028c07c35bfa6a250e727c3b2b42",
+    "main.jsx": "bb753d56e1cae008c6ba4e95a00f674fc84411dbd031fc025cec199411c57812",
+    "main.py": "0973d20c8cc6e244b89448b2cd6b8258c840fc9ac5d1f17325de45bdb3343eeb",
+    "plates.py": "310aff2097c1237a0140cf48f8f88e42657488c9f0a9fdbe47b9551d072d54b1",
+    "plots.py": "b6843df056be89e6c252c2933882229cb0a0348650a4d96245075eb8946db6ea",
+    "print.jsx": "7fcc6fc85643c2a5c561769e48fbaaa6a841dfcd0e203f1874eb611bb935b3f2",
+    "qcl-example.json": "66c64c52c685cd889bbffdda1aef27d041ec4becb1d867ee7a918498d8c2bcb9",
+    "README.md": "3fa4097ae97cf1ffbd732bbf9ada2b9c8eefad72e575bf5cb7ff3dc0fb87f28f",
+    "sample-004.txt": "bff7b0903308845f8de7227a53abf42976c63ceb55b35cb545b1d61a85c9cff6",
+    "superlattice.py": "63728ea056ff3e99fd260323e3bc5a176be5b67e61f0ae743275795018fc70ef",
+    "test_desktop.py": "994b897d78eedbf5363da3c3c09f69af4abf9cf2709cd3b2a88c0f176152aff6",
+    "test_lab.mjs": "79f9c286192993ae3565f12a158f148b4e4beac3c24a5e069337b4248b9ca896",
+    "theme.py": "ba4d2330e620bdb7e511c327cc19c064baffa4f67284389abf8639e09d019972"
+  },
+  "screenshots": {
+    "web": {
+      "sha256": "7eb547949c7f50dbed1ceb8243153512fe694d7853295e7e3308fcdd6632d2e2",
+      "size": [
+        1440,
+        900
+      ],
+      "scroll": [
+        1440,
+        900
+      ],
+      "text": 664,
+      "check_text": []
+    },
+    "desktop": {
+      "sha256": "45ec18c1f4d71660c79c8515e685a1f5d746b54ec61cba505f0719ccbb399eeb",
+      "size": [
+        1440,
+        900
+      ],
+      "check_text": []
+    },
+    "web-small": {
+      "sha256": "9d4d946cd0084230cf35bed5576ef562afcfb39d96b45dec77ec138e5c91cc25",
+      "size": [
+        1040,
+        720
+      ],
+      "scroll": [
+        1040,
+        720
+      ],
+      "text": 646,
+      "check_text": []
+    },
+    "desktop-small": {
+      "sha256": "36b50a7083558c9490831501213e1193781d0e3a1f56d4bf7ab5070373a7a455",
+      "size": [
+        1040,
+        720
+      ],
+      "check_text": []
+    }
+  },
+  "web_probe": {
+    "checks": [
+      "six devices",
+      "confirm target",
+      "cancel",
+      "confirm target",
+      "stopped",
+      "confirm target",
+      "restarted",
+      "reconnected",
+      "range, series, filters clicked"
+    ],
+    "errors": [],
+    "issue": null
+  },
+  "desktop_probe": {
+    "checks": [
+      "31 periods -> 604.5 nm",
+      "JSON saved 31",
+      "30 periods -> 585 nm",
+      "JSON reopened 31",
+      "6 -> 7 layers",
+      "7 -> 6 layers"
+    ],
+    "resized": [
+      1040,
+      720
+    ],
+    "initial_rows": [
+      6
+    ],
+    "after_add": [
+      7
+    ],
+    "after_remove": [
+      6
+    ]
+  }
+}
